@@ -6,6 +6,8 @@ synopsis: 'Gizem, en sevdiği oyuncağı Ayı Bobo ile birlikte hayal dolu gecel
 ageRange: 3-6
 duration: 45 Dakika
 heroImage: /images/plays-images/ayi-bobo/bobo8.webp
+seoTitle: Ayı Bobo – Ankara Çocuk Tiyatrosu
+seoDescription: "Çan Tiyatrosu'nun Ayı Bobo çocuk oyunu, kaybolan oyuncağını arayan Gizem'in dostluk ve affetme dolu macerasını anlatıyor. 3–6 yaş için."
 gallery:
   - /images/plays-images/ayi-bobo/IMG-20251023-WA0002.jpg
   - /images/plays-images/ayi-bobo/IMG-20251023-WA0003.jpg

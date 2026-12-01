@@ -15,6 +15,6 @@ instructors:
 heroImage: /images/academy/Oyunculuk-Atölyesi.png
 featured: true
 seoTitle: Beden ve Sahne | Oyunculuk Atölyesi
-seoDescription: 'Ankara tiyatro ve oyunculuk atölyesi. Yetişkinler için tiyatro atölyesi. Tiyatro eğitimi. Temel tiyatro oyunculuk, tiyatro oyunculuğu atölyesi. Çan Tiyatrosu, Beden ve Sahne atölyesi.'
+seoDescription: "Çan Tiyatrosu'nun Ankara'daki yetişkin oyunculuk atölyesinde beden, nefes, odak ve sahne çalışmalarıyla temel oyunculuk deneyimi kazanın."
 ---
 

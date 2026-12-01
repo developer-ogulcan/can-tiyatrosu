@@ -17,6 +17,6 @@ heroImage: /images/academy/Doğaçlama-Tiyatro-Atölyesi.png
 featured: true
 order: -3
 seoTitle: Spontane Üretim | Doğaçlama Atölyesi
-seoDescription: 'Bilincin değil, bilinçaltının ürünü olan doğaçlama; uygun koşullar içerisinde yeni uygunluklar üretmektik. Atölyemizin temel amacı doğaçlamayı derinlikleriyle ele almak, doğru doğaçlamayı öğrenmektir. Her katılımcı için uygundur, deneyim gerektirmez.'
+seoDescription: "Çan Tiyatrosu'nun doğaçlama atölyesinde sahnede dinleme, anlık üretim ve birlikte hikâye kurma çalışmaları yapın. Deneyim gerekmez."
 ---
 

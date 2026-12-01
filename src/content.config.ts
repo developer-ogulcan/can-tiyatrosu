@@ -353,6 +353,8 @@ const announcements = defineCollection({
       image: z.string().optional(),
       featured: z.boolean().default(false),
       externalUrl: z.string().optional(),
+      seoTitle: z.string().optional(),
+      seoDescription: z.string().optional(),
     }),
 });
 

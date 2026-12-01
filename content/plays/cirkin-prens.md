@@ -14,7 +14,9 @@ synopsis: |-
   Peki, dünyanın en çirkin insanı güzel olmak isterse ne olur?
 ageRange: '+18'
 duration: 80 Dakika
-heroImage: /images/plays-images/cirkin-prens/CirkinPrens-Son-Afis_cleaned.png
+heroImage: /images/plays-images/cirkin-prens/cirkin-prens-afis.jpg
+seoTitle: Çirkin Prens – Ankara'da Absürt Komedi
+seoDescription: "Çan Tiyatrosu'nun +18 absürt komedisi Çirkin Prens, güzellik algısını kara mizahla sorguluyor. Ankara'daki gösterim ve bilet bilgilerini inceleyin."
 gallery:
   - /images/plays-images/cirkin-prens/Cirkin_Prens_Tanitim_Kitapcigi_page-0001.jpg
   - /images/plays-images/cirkin-prens/Cirkin_Prens_Tanitim_Kitapcigi_page-0002.jpg

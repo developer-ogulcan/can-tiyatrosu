@@ -32,8 +32,8 @@ const formattedDate = dateObj.toLocaleDateString('tr-TR', {
 ---
 
 <Layout
-  title={`${announcement.title} | Çan Tiyatrosu`}
-  description={announcement.summary}
+  title={announcement.seoTitle || `${announcement.title} | Çan Tiyatrosu`}
+  description={announcement.seoDescription || announcement.summary}
   image={announcement.image}
   imageAlt={announcement.title}
   type="article"

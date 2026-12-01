@@ -11,6 +11,8 @@ synopsis: |-
 ageRange: '+16'
 duration: 90 Dakika
 heroImage: /images/plays-images/scapinin-dolaplari/7BA71599-F536-47DB-9AE9-64F5F86D20E7.jpeg
+seoTitle: Scapin'in Dolapları – Ankara Komedisi
+seoDescription: "Molière'in komedisi Scapin'in Dolapları, aşk peşindeki gençler ve kurnaz Scapin'in bitmeyen oyunlarını Çan Tiyatrosu sahnesine taşıyor. +16."
 cast:
   - Oğulcan Topsakal | Scapin
   - Nurullah Dağ | Géronte - Octave

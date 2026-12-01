@@ -9,6 +9,8 @@ synopsis: |-
 ageRange: 3-9
 duration: 45 Dakika
 heroImage: /images/plays-images/bizimkiler-uzayda/Bizimkiler-Uzayda-Afis.png
+seoTitle: Bizimkiler Uzayda – Ankara Çocuk Oyunu
+seoDescription: "Uzayda geçen çocuk oyunu Bizimkiler Uzayda, farklı gezegenlerde yaşayanların dostluk ve vicdanla buluşmasını anlatıyor. 3–9 yaş için."
 gallery:
   - /images/plays-images/bizimkiler-uzayda/Bizimkiler-Uzayda-002.jpg
   - /images/plays-images/bizimkiler-uzayda/IMG-20211202-WA0007.jpg

@@ -6,6 +6,8 @@ synopsis: 'Konservatuarın, oyunculuk bölümünü bitiren dört kafadar… Gele
 ageRange: Gençlik - Yetişkin
 duration: 60 Dakika
 heroImage: /images/plays-images/ah-su-tiyatrocular/IMG-20251217-WA0003.jpg
+seoTitle: Ah Şu Tiyatrocular – Ankara Tiyatro Oyunu
+seoDescription: "Çan Tiyatrosu'nun Ah Şu Tiyatrocular oyunu, kendi sahnesini kurmaya çalışan dört mezunun hikâyesini anlatıyor. Ankara gösterimlerini keşfedin."
 gallery:
   - /images/plays-images/ah-su-tiyatrocular/IMG-20251217-WA0007.jpg
   - /images/plays-images/ah-su-tiyatrocular/IMG-20260201-WA0011.jpg

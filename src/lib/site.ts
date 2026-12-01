@@ -3,7 +3,7 @@ export const SITE = {
   founded: 1984,
   tagline: "Türkiye'nin Yaşayan En Eski Çocuk ve Gençlik Tiyatrosu",
   description:
-    "1984’ten bu yana kesintisiz sahnede olan Çan Tiyatrosu; çocuk, gençlik ve yetişkin seyirci için oyunlar üreten, köklü bir tiyatro kuruluşudur.",
+    "1984'ten bu yana Ankara'da çocuk, gençlik ve yetişkin tiyatrosu yapan Çan Tiyatrosu'nun oyunlarını keşfedin; gösterim ve bilet bilgilerine ulaşın.",
 
   url: 'https://cantiyatrosu.com.tr',
 

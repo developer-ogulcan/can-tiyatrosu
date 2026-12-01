@@ -17,6 +17,6 @@ heroImage: /images/academy/Yazarlık-Atölyesi.png
 applyLabel: Başvuru Yap
 featured: true
 seoTitle: Yazının Anatomisi | Yaratıcı Yazarlık Atölyesi
-seoDescription: 'Yetişkinler için yazarlık atölyesi. Ankara, yazarlık atölyesi. Çan Sanat Akademisi, Yazının Anatomisi Oğulcan Topsakal atölyesi.'
+seoDescription: "Ankara'daki yaratıcı yazarlık atölyesinde metin kurmayı öğrenin, kendi yazınızı oluşturup grupla geliştirin. Önceki deneyim şartı yoktur."
 ---
 

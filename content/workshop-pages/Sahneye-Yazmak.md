@@ -16,6 +16,6 @@ cover: /images/academy/Oyun-Yazarlığı-Atölyesi.png
 heroImage: /images/academy/Oyun-Yazarlığı-Atölyesi.png
 featured: true
 seoTitle: Sahneye Yazmak | Oyun Yazarlığı Atölyesi
-seoDescription: 'Ankara, tiyatro yazarlığı atölyesi. Çan Tiyatrosu bünyesinde oyun yazarlığı atölyesi. Temel ve ileri programlar ile oyun yazarlığını öğrenin.'
+seoDescription: "Ankara'daki oyun yazarlığı atölyesinde diyalog, çatışma ve sahneye uygun anlatım üzerine çalışın; kendi oyununuzu yazıp grupla geliştirin."
 ---
 

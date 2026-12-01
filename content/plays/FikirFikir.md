@@ -11,6 +11,8 @@ synopsis: |-
 ageRange: '+16'
 duration: 60 Dakika
 heroImage: /images/Events/Fikir-Fikir.png
+seoTitle: Fikir Fikir – Ankara Bilgi Yarışması
+seoDescription: "Ankara'daki Fikir Fikir; sanat, tarih, müzik ve genel kültür sorularını ekipçe çözebileceğiniz interaktif bir bilgi yarışması etkinliğidir."
 gallery:
   - /images/Events/20261120_210618.jpg
   - /images/Events/20261031_191645.jpg

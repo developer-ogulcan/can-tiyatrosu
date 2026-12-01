@@ -1,6 +1,6 @@
 ---
-defaultTitle: Çan Tiyatrosu | Ankara Çocuk Tiyatrosu ve Yetişkin Oyunları
-defaultDescription: '1984’ten bu yana kesintisiz sahnede olan Çan Tiyatrosu; çocuk, gençlik ve yetişkin seyirci için oyunlar üreten kuruluş.'
+defaultTitle: Çan Tiyatrosu | Ankara Çocuk ve Yetişkin Tiyatrosu
+defaultDescription: "1984'ten bu yana Ankara'da çocuk, gençlik ve yetişkin tiyatrosu yapan Çan Tiyatrosu'nun oyunlarını keşfedin; gösterim ve bilet bilgilerine ulaşın."
 defaultOgImage: /images/og-image.jpg
 logo: /images/logo.png
 organizationDescription: 'Türkiye''nin Yaşayan En Eski Çocuk ve Gençlik Tiyatrosu | Kuruluş: 1984 | Çocuklar, gençler ve yetişkinlere yönelik her yaşa uygun oyunlar, atölyeler ve sahne etkinlikleri'

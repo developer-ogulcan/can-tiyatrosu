@@ -13,6 +13,8 @@ synopsis: |-
 ageRange: Yetişkin
 duration: 90 Dakika
 heroImage: /images/plays-images/phol-ende/IMG-20260110-WA0002.jpg
+seoTitle: Phol Ende – Ankara Yetişkin Tiyatrosu
+seoDescription: "Çan Tiyatrosu'nun yetişkin oyunu Phol Ende, insanlığın doğuşunu ve varoluşu grotesk, mitolojik bir anlatımla sorgulayan kozmik bir trajedidir."
 gallery:
   - /images/plays-images/phol-ende/IMG-20260208-WA0142-(1).jpg
   - /images/plays-images/phol-ende/IMG-20260208-WA0150-(1).jpg

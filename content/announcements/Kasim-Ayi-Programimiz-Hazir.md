@@ -2,6 +2,8 @@
 title: Kasım Ayı Programımız Hazır!
 date: 2026-10-26T12:47:45.045Z
 summary: 'Yepyeni oyunlarımızla, kasım ayına hazırız! Hem yetişkinler hem de çocuklar için çeşitli gösterilerimiz kasım ayı boyunca devam edecek!'
+seoTitle: Kasım 2026 Tiyatro Programı | Çan Tiyatrosu
+seoDescription: "Çan Tiyatrosu'nun Kasım 2026 programında çocuk oyunları, yetişkin tiyatrosu ve Quiz Night etkinliklerinin tarihlerini inceleyin."
 image: /images/press-images/an_Tiyatrosu_Kas_m_2026_Program_-_Removed_cleaned.png
 featured: true
 content: |-

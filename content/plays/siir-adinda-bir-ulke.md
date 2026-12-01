@@ -6,6 +6,8 @@ synopsis: 'Yıllarca pek çok ülkeyi işgal eden ama hayatında tek bir satır 
 ageRange: 2-9
 duration: 45 Dakika
 heroImage: /images/plays-images/IMG-20251013-WA0004.jpg
+seoTitle: Şiir Adında Bir Ülke – Çocuk Oyunu
+seoDescription: "Çan Tiyatrosu'nun interaktif çocuk oyunu Şiir Adında Bir Ülke, şiir ve dostlukla savaşın yerini barışın alabileceğini anlatıyor. 2–9 yaş."
 gallery:
   - /images/plays-images/IMG-20260122-WA0003.jpg
   - /images/plays-images/IMG-20260122-WA0004.jpg

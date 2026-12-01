@@ -17,6 +17,6 @@ instructors:
 heroImage: /images/academy/Kısa-Film-Üretim-Atölyesi.png
 featured: true
 seoTitle: Kısa Metraj | Kısa Film Üretim Atölyesi
-seoDescription: Grup halinde kısa film üretimi gerçekleştirilen eğlenceli bir sanat atölyesi. Ankara'da yetişkinler için eğlenceli kısa film atölyesi.
+seoDescription: "Ankara'da kısa film üretim atölyesi: fikrinizi senaryo ve çekim planına dönüştürün. Ekipman veya önceki sinema deneyimi gerekmez."
 ---
 

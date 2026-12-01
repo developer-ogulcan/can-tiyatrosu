@@ -1,10 +1,12 @@
 ---
-title: Çan Akamedi 2027 sezonu için kayıtlarımız başladı!
+title: Çan Akademi 2027 sezonu için kayıtlarımız başladı!
 date: 2026-08-08T13:57:28.001Z
 summary: |-
   Öğren, Üret, Sahneye Çık!
 
   Çan Akademi: serbestçe üretim yapabileceğiniz, tiyatronun tüm üretim alanlarında eğitim alabileceğiniz, özgürce sahneye çıkabileceğiniz bir kolektif tiyatro akademisidir.
+seoTitle: Çan Akademi 2027 Başvuruları | Çan Tiyatrosu
+seoDescription: "Çan Akademi'de yazarlık, oyunculuk, yönetmenlik ve sahne üretimi alanlarında çalışın; 2027 sezonu programı ve başvuru bilgilerini inceleyin."
 image: /images/logo.png
 featured: true
 externalUrl: ''

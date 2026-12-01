@@ -6,6 +6,8 @@ synopsis: 'Şakir Televizyon dizilerine özenen süper kahraman olmak isteyen am
 ageRange: 3-12
 duration: 45 Dakika
 heroImage: /images/plays-images/sakar-kahraman/sakar-kahraman-202511595429ead15e17e52e43febf3119433c23b3c8.png
+seoTitle: Sakar Kahraman – Ankara Çocuk Oyunu
+seoDescription: "Çan Tiyatrosu'nun çocuk oyunu Sakar Kahraman, masal dünyasına karışan sakar bir süper kahramanla çalışmanın ve sorumluluğun önemini anlatıyor."
 gallery:
   - /images/plays-images/sakar-kahraman/IMG-20241213-WA0020.jpg
   - /images/plays-images/sakar-kahraman/20261118_194656.jpg

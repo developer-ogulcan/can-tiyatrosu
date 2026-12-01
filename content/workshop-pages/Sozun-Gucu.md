@@ -15,7 +15,7 @@ instructors:
 cover: /images/academy/Diksiyon-ve-Etkili-Konuşma.png
 heroImage: /images/academy/Diksiyon-ve-Etkili-Konuşma.png
 featured: true
-seoTitle: Sözün Gücü | Diksiyon ve Etkili İletişim Atölyesi
-seoDescription: 'Etkili iletişim ve diksiyon, yetişkinler için iletişim atölyesi. Doğru nefes almak, doğru artikülasyon için etkili atölye.'
+seoTitle: Sözün Gücü | Ankara Diksiyon Atölyesi
+seoDescription: "Ankara'da diksiyon ve etkili iletişim atölyesi. Nefes, vurgu ve net konuşma çalışmalarıyla sunumlarda kendinizi daha rahat ifade edin."
 ---
 

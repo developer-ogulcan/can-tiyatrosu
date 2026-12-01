@@ -8,6 +8,8 @@ synopsis: |-
 ageRange: 3-12
 duration: 45 Dakika
 heroImage: /images/plays-images/uykucu-prens/uykucuprens.png
+seoTitle: Uykucu Prens – Ankara Çocuk Oyunu
+seoDescription: "Çan Tiyatrosu'nun Uykucu Prens çocuk oyunu, tembel prense sorumlulukları ve çalışmanın önemini eğlenceli bir macerayla anlatıyor. 3–12 yaş."
 cast:
   - Sercan Sondoğaç
   - Nida Erdem
