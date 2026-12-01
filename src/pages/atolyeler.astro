@@ -58,7 +58,12 @@ const modalWorkshops = [
 ];
 ---
 
-<Layout title={workshopsData.title} description={workshopsData.description || 'Çocuklar ve gençler için dönemsel oyunculuk, yaratıcı drama ve sahne atölyeleri.'}>
+<Layout
+  title={workshopsData.title}
+  description={workshopsData.description || 'Çocuklar ve gençler için dönemsel oyunculuk, yaratıcı drama ve sahne atölyeleri.'}
+  image={periodWorkshops.find((workshop) => workshop.data.heroImage)?.data.heroImage}
+  imageAlt="Çan Tiyatrosu atölye görselleri"
+>
   <PageHero
     eyebrow={workshopsData.eyebrow}
     title={workshopsData.title}

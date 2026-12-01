@@ -36,7 +36,12 @@ const toSlug = (entry: any) => {
 };
 ---
 
-<Layout title="Hizmetler" description="Çan Tiyatrosu'nun kurumsal gösterim, animasyon ve maskot kiralama hizmetleri.">
+<Layout
+  title="Hizmetler"
+  description="Çan Tiyatrosu'nun kurumsal gösterim, animasyon ve maskot kiralama hizmetleri."
+  image={detailsCollection.find((item) => item.data.gallery[0])?.data.gallery[0]}
+  imageAlt="Çan Tiyatrosu hizmetlerinden görseller"
+>
   <PageHero
     eyebrow={servicesData.eyebrow}
     title={servicesData.title}

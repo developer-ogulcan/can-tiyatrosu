@@ -104,6 +104,8 @@ const eventsLd = tickets
 <Layout 
   title="Bilet Al | Çan Tiyatrosu Sahne Etkinlikleri" 
   description="Çan Tiyatrosu repertuvarındaki çocuk oyunları, yetişkin oyunları, etkinlikler ve atölyeler için online bilet satın alın, toplu bilet talebi oluşturun."
+  image={tickets.find((ticket) => ticket.coverImage)?.coverImage}
+  imageAlt="Çan Tiyatrosu gösteri ve etkinlik afişleri"
   jsonLd={eventsLd}
 >
   <PageHero

@@ -44,7 +44,12 @@ const plays = (await getCollection('plays'))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
 ---
 
-<Layout title={currentCategory.label} description={currentCategory.lede}>
+<Layout
+  title={currentCategory.label}
+  description={currentCategory.lede}
+  image={plays.find((play) => play.data.heroImage)?.data.heroImage}
+  imageAlt={`${currentCategory.label} afişleri`}
+>
   <PageHero eyebrow="Repertuvar" title={currentCategory.label} lede={currentCategory.lede} />
 
   <Section tone="paper">

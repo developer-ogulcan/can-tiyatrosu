@@ -31,7 +31,14 @@ const formattedDate = dateObj.toLocaleDateString('tr-TR', {
 });
 ---
 
-<Layout title={`${announcement.title} | Çan Tiyatrosu`} description={announcement.summary}>
+<Layout
+  title={`${announcement.title} | Çan Tiyatrosu`}
+  description={announcement.summary}
+  image={announcement.image}
+  imageAlt={announcement.title}
+  type="article"
+  publishedTime={announcement.date}
+>
   <PageHero
     eyebrow={formattedDate}
     title={announcement.title}

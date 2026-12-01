@@ -59,6 +59,8 @@ const categoryCards = [
 <Layout
   title="Oyunlar"
   description="Çan Tiyatrosu repertuvarındaki çocuk ve yetişkin oyunları ile etkinlikler."
+  image={allPlays.find((play) => play.data.heroImage)?.data.heroImage}
+  imageAlt="Çan Tiyatrosu oyun afişleri"
 >
   <PageHero
     eyebrow="Repertuvar"

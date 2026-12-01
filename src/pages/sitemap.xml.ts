@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { NAV, FOOTER_LINKS } from '../lib/site';
+import { getCleanSlug } from '../lib/slug';
 
 const playRoutes = {
   cocuk: 'cocuk-oyunlari',
@@ -13,7 +14,7 @@ const escapeXml = (s: string) =>
 
 export const GET: APIRoute = async ({ site, url }) => {
   const origin = (site ?? url).origin;
-  const paths = new Set<string>(['/', '/performanslar/etkinlikler']);
+  const paths = new Set<string>(['/', '/basvurular/can-akademi', '/performanslar/etkinlikler']);
 
   for (const item of NAV) {
     paths.add(item.href);
@@ -23,22 +24,29 @@ export const GET: APIRoute = async ({ site, url }) => {
     .flat()
     .forEach((l) => paths.add(l.href));
 
-  try {
-    const plays = await getCollection('plays');
-    plays.forEach((p) => paths.add(`/performanslar/${playRoutes[p.data.category]}/${p.id}`));
-  } catch (e) {
-    /* koleksiyon boşsa geç */
-  }
+  const plays = await getCollection('plays');
+  plays.forEach((p) => paths.add(`/performanslar/${playRoutes[p.data.category]}/${p.id}`));
 
-  try {
-    const workshopPages = await getCollection('workshopPages');
-    workshopPages.forEach((p) => paths.add(`/atolyeler/${p.id}`));
-  } catch (e) {
-    /* koleksiyon boşsa geç */
-  }
+  const workshopPages = await getCollection('workshopPages');
+  workshopPages.forEach((p) => paths.add(`/atolyeler/${p.id}`));
+
+  const announcements = await getCollection('announcements');
+  announcements.forEach((entry) => paths.add(`/haberler/${entry.id}`));
+
+  const serviceDetails = await getCollection('serviceDetails');
+  serviceDetails.forEach((entry) => paths.add(`/hizmetler/${getCleanSlug(entry)}`));
+
+  const pageSeo = await getCollection('pageSeo');
+  const noindexPaths = new Set(
+    pageSeo.flatMap((entry) =>
+      (entry.data.pages ?? [])
+        .filter((page) => page.noindex)
+        .map((page) => page.path.replace(/\/+$/, '') || '/'),
+    ),
+  );
 
   const urls = [...paths]
-    .filter((p) => p.startsWith('/') && !p.startsWith('/admin'))
+    .filter((p) => p.startsWith('/') && !p.startsWith('/admin') && !noindexPaths.has(p))
     .sort()
     .map((p) => {
       const priority = p === '/' ? '1.0' : p === '/bilet' || p === '/performanslar' ? '0.9' : '0.7';

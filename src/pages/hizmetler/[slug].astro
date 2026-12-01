@@ -9,24 +9,7 @@ import Accordion from '../../components/Accordion.astro';
 import FormField from '../../components/FormField.astro';
 import Button from '../../components/Button.astro';
 import Lightbox from '../../components/Lightbox.astro';
-
-function getCleanSlug(entry: any) {
-  if (!entry) return '';
-  const raw = entry.slug || entry.id || entry.filePath || '';
-  let filename = raw.split('/').pop() || raw;
-  filename = filename.replace(/\.mdx?$/, '');
-  return filename
-    .toLowerCase()
-    .trim()
-    .replace(/ğ/g, 'g')
-    .replace(/ü/g, 'u')
-    .replace(/ş/g, 's')
-    .replace(/ı/g, 'i')
-    .replace(/ö/g, 'o')
-    .replace(/ç/g, 'c')
-    .replace(/[^a-z0-9-]/g, '-')
-    .replace(/-+/g, '-');
-}
+import { getCleanSlug } from '../../lib/slug';
 
 export async function getStaticPaths() {
   const details = await getCollection('serviceDetails');
@@ -65,7 +48,7 @@ const otherServices = details
   }));
 ---
 
-<Layout title={data.title} description={data.lede}>
+<Layout title={data.title} description={data.lede} image={data.gallery[0]} imageAlt={data.title}>
   <PageHero
     eyebrow={data.eyebrow}
     title={data.title}
